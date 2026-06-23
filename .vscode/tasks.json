@@ -1,0 +1,74 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build (Debug)",
+            "type": "shell",
+            "command": "D:/mingw64/bin/g++.exe",
+            "args": [
+                "-std=c++17",
+                "-g3",
+                "-DSFML_STATIC",
+                "main.cpp",
+                "-o",
+                "desktop-pet.exe",
+                "-I", "D:/SFML-2.6.1/include",
+                "-L", "D:/SFML-2.6.1/lib",
+                "-lsfml-graphics-d",
+                "-lsfml-window-d",
+                "-lsfml-system-d",
+                "-lfreetype",
+                "-lopenal32",
+                "-lflac",
+                "-lvorbisenc",
+                "-lvorbisfile",
+                "-lvorbis",
+                "-logg",
+                "-lopengl32",
+                "-lwinmm",
+                "-lgdi32",
+                "-static"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Build (Release)",
+            "type": "shell",
+            "command": "D:/mingw64/bin/g++.exe",
+            "args": [
+                "-std=c++17",
+                "-O2",
+                "-DSFML_STATIC",
+                "main.cpp",
+                "-o",
+                "desktop-pet.exe",
+                "-I", "D:/SFML-2.6.1/include",
+                "-L", "D:/SFML-2.6.1/lib",
+                "-lsfml-graphics",
+                "-lsfml-window",
+                "-lsfml-system",
+                "-lfreetype",
+                "-lopenal32",
+                "-lflac",
+                "-lvorbisenc",
+                "-lvorbisfile",
+                "-lvorbis",
+                "-logg",
+                "-lopengl32",
+                "-lwinmm",
+                "-lgdi32",
+                "-static",
+                "-mwindows"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
