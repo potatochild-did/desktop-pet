@@ -1,0 +1,10 @@
+*.exe
+*.dll
+screenshot*.png
+frames_raw/
+frames_click_raw/
+frames_click2_raw/
+frames_click3_raw/
+frames_clean/
+frames_backup/
+__pycache__/
